@@ -1,0 +1,7 @@
+{
+    "code-runner.executorMap": {
+        "c": "cd $dir && gcc $fileName -I\"C:/Program Files/MySQL/MySQL Server 8.0/include\" -L\"C:/Program Files/MySQL/MySQL Server 8.0/lib\" -lmysql -o $fileNameWithoutExt && $dir$fileNameWithoutExt"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true
+}
